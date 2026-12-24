@@ -1,0 +1,50 @@
+[
+  {
+    "id": "p1",
+    "name": "Forever Crochet Flowers",
+    "description": "A charming handmade floral gift that stays beautiful for years.",
+    "price": 299,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crochet%20flower.jpg?width=700",
+    "available": true
+  },
+  {
+    "id": "p2",
+    "name": "Floral Accessories",
+    "description": "Cute handmade accents for bags, desks and special moments.",
+    "price": 149,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Szyde%C5%82kowane%20kwiaty.jpg?width=700",
+    "available": true
+  },
+  {
+    "id": "p3",
+    "name": "Crochet Soft Toys",
+    "description": "Adorable soft companions, carefully stitched with attention to detail.",
+    "price": 399,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crochet%20amigurumi.jpg?width=700",
+    "available": true
+  },
+  {
+    "id": "p4",
+    "name": "Handmade Craft & Décor",
+    "description": "Add a cozy handmade touch to your favourite corner.",
+    "price": 499,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crochetgreen.jpg?width=700",
+    "available": true
+  },
+  {
+    "id": "p5",
+    "name": "Amigurumi Dolls",
+    "description": "Sweet character-inspired crochet creations made to order.",
+    "price": 599,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crochet%20amigurumi.jpg?width=700",
+    "available": true
+  },
+  {
+    "id": "p6",
+    "name": "Handmade Gift Sets",
+    "description": "A thoughtful little surprise for birthdays and celebrations.",
+    "price": 249,
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crocheted%20flower.jpg?width=700",
+    "available": true
+  }
+]
