@@ -39,6 +39,27 @@
 .step h3{font-size:19px;margin:0 0 10px;color:var(--navy)}.step p{margin:0;color:#52677e;line-height:1.6}
 @media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.steps{grid-template-columns:1fr;gap:13px}.step{min-height:0;padding:22px}.step strong{width:42px;height:42px}}
+
+/* Premium handmade promise cards */
+#why{position:relative;overflow:hidden;background:radial-gradient(ellipse at 12% 12%,rgba(255,255,255,.9),transparent 38%),linear-gradient(135deg,#e9f7ff 0%,#dff1ff 48%,#fff8e8 100%)}
+#why:before,#why:after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(1px)}
+#why:before{width:210px;height:210px;right:-85px;top:25px;background:rgba(168,215,247,.32)}
+#why:after{width:150px;height:150px;left:-65px;bottom:10px;background:rgba(244,245,0,.13)}
+#why h2{position:relative;font-size:clamp(30px,4vw,42px);letter-spacing:-.7px}
+#why h2:after{content:"";display:block;width:62px;height:4px;border-radius:8px;background:linear-gradient(90deg,#a8d7f7,#f4f500);margin:16px auto 0}
+#why .intro{position:relative;margin-top:12px}
+#why .features{position:relative;max-width:1160px;margin:34px auto 0;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#why .feature{position:relative;overflow:hidden;min-height:210px;padding:30px 24px 26px;border:1px solid rgba(168,215,247,.75);border-radius:24px;background:rgba(255,255,255,.88);box-shadow:0 12px 30px rgba(6,27,61,.08);backdrop-filter:blur(8px);transition:transform .3s ease,box-shadow .3s ease}
+#why .feature:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#a8d7f7,#f4f500)}
+#why .feature:nth-child(2):before{background:linear-gradient(90deg,#f2b8cf,#a78bfa)}
+#why .feature:nth-child(3):before{background:linear-gradient(90deg,#f4d58d,#f4f500)}
+#why .feature:hover{transform:translateY(-8px);box-shadow:0 20px 42px rgba(6,27,61,.14)}
+#why .feature span{display:flex;width:62px;height:62px;align-items:center;justify-content:center;margin:0 auto 14px;border-radius:20px;background:linear-gradient(145deg,#e8f6ff,#d7edff);font-size:32px;box-shadow:inset 0 0 0 1px #cce7f8}
+#why .feature:nth-child(2) span{background:linear-gradient(145deg,#fff0f5,#f8dce9);box-shadow:inset 0 0 0 1px #f1c8d9}
+#why .feature:nth-child(3) span{background:linear-gradient(145deg,#fffbe4,#fff0c2);box-shadow:inset 0 0 0 1px #f1e2a4}
+#why .feature b{font-size:19px;margin:0 0 10px}
+#why .feature p{margin:0;line-height:1.65}
+@media(max-width:720px){#why .features{grid-template-columns:1fr;max-width:440px;gap:14px}#why .feature{min-height:0;padding:26px 20px}}
 </style></head><body>
 <header><strong><img class="brand-logo" src="assets/file_00000000be089211864c412c07337f30.png" alt="Himalayan Crochet Craft logo"><span class="brand-name">Himalayan Crochet Craft</span></strong><nav><a href="collection.html">Collection</a><a href="#about">About Us</a><a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#custom">Custom Orders</a><a href="#contact">Contact</a><a href="owner.html">Owner</a><a class="cart-link" href="cart.html">🛒 Cart (<span id="cart-count">0</span>)</a></nav></header>
 <main>
