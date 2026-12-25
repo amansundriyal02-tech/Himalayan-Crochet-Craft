@@ -8,7 +8,7 @@
 <section class="panel" id="authPanel"><h2>Owner Login</h2><p class="muted">First time? Complete one-time owner setup below. After setup, use your password to log in.</p>
 <div class="field"><label for="activation">One-time setup code (first setup only)</label><input id="activation" type="password" autocomplete="off" placeholder="Enter setup code"></div>
 <div class="field"><label for="password">Owner password</label><input id="password" type="password" autocomplete="current-password" minlength="12" placeholder="At least 12 characters"></div>
-<div class="actions"><button id="setup">Create Owner Account</button><button id="login" class="secondary">Login</button></div>
+<div class="actions"><button id="setup" type="button" onclick="document.getElementById('authStatus').textContent='Button clicked — checking setup…'; if(typeof setup==='function') setup(); else document.getElementById('authStatus').textContent='JavaScript load nahi hua. Hard refresh (Ctrl+Shift+R) karo.';">Create Owner Account</button><button id="login" type="button" class="secondary" onclick="document.getElementById('authStatus').textContent='Login button clicked…'; if(typeof login==='function') login(); else document.getElementById('authStatus').textContent='JavaScript load nahi hua. Hard refresh karo.';">Login</button></div>
 <div id="authStatus" class="status" role="status">Create your owner account once, then log in.</div></section>
 <div id="workspace" class="hidden">
 <section class="panel"><h2>Store Overview</h2><div class="stats"><div class="stat"><strong id="total">0</strong><span>Total products</span></div><div class="stat"><strong id="live">0</strong><span>Available</span></div><div class="stat"><strong id="off">0</strong><span>Out of stock</span></div></div></section>
